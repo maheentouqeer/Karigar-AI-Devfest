@@ -1583,5 +1583,4 @@ MIN 8-10 — Q&A
 
 ---
 
-*Karigar AI National Finals | Silent Shadow*
-*maheentouqeer76@gmail.com | AISeekho 2026 Track 2*
+
