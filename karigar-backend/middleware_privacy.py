@@ -1,0 +1,1 @@
+"""Karigar AI middleware package."""

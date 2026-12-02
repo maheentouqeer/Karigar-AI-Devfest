@@ -1,0 +1,29 @@
+// ── Provider home DEMO_REQUESTS patch ──
+// Paste this over the DEMO_REQUESTS constant in provider-home.tsx
+
+const DEMO_REQUESTS: IncomingRequestWithDistance[] = [
+  {
+    id: 'DEMO-1',
+    service_type: 'plumbing',
+    location: 'G-13/1, Islamabad',
+    budget: 850,
+    urgency: 4,
+    minutes_ago: 2,
+    status: 'pending',
+    customerName: 'Ahmad Ali',
+    customerTrustScore: 82,    // FIX: was missing → showed "Trust: /100"
+    distance_km: 1.2,
+  } as any,
+  {
+    id: 'DEMO-2',
+    service_type: 'electrical',
+    location: 'F-10/2, Islamabad',
+    budget: 1200,
+    urgency: 5,
+    minutes_ago: 11,
+    status: 'pending',
+    customerName: 'Sarah K.',
+    customerTrustScore: 91,    // FIX: was missing → showed "Trust: /100"
+    distance_km: 2.8,
+  } as any,
+];
