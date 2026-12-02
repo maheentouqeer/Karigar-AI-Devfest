@@ -1,6 +1,6 @@
 # Karigar AI — Technical Documentation
-### AISeekho 2026 Hackathon | Track 2: AI Service Orchestrator for Informal Economy
-**Team:** Maheen Touqeer | **Account:** maheentouqeer@karigar.ai
+
+**Team:** Silent Shadow | **Account:** maheentouqeer@karigar.ai
 
 ---
 
@@ -917,7 +917,7 @@ To scale to 10x: enable ADK agent parallelization (Discovery + Ranking can run s
 
 ---
 
-*Documentation compiled for AISeekho 2026 Hackathon submission.*  
+*Documentation compiled for  Hackathon submission.*  
 *App: Karigar AI | Track 2: AI Service Orchestrator for Informal Economy*  
 *Backend: FastAPI + Google ADK | Mobile: React Native + Expo SDK 54*  
 *Agents: 7 Google ADK agents powered by Gemini 2.5 Flash/Pro*
